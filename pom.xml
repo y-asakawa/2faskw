@@ -31,9 +31,9 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>21</maven.compiler.release>
 
-        <shibboleth.idp.version>5.2.3</shibboleth.idp.version>
-        <shibboleth.shared.version>9.2.3</shibboleth.shared.version>
-        <opensaml.version>5.2.3</opensaml.version>
+        <shibboleth.idp.version>5.3.0</shibboleth.idp.version>
+        <shibboleth.shared.version>9.3.0</shibboleth.shared.version>
+        <opensaml.version>5.3.0</opensaml.version>
         <totp.plugin.version>2.3.2</totp.plugin.version>
         <webauthn.test.version>1.4.3</webauthn.test.version>
         <yubico.webauthn.test.version>2.10.1</yubico.webauthn.test.version>
